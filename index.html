@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Museum of Future Technology</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://db.onlinewebfonts.com/c/5ac3fe7c6abd2f62067f266d89671492?family=HelveticaNowDisplay-Medium">
+
+<link rel="stylesheet"
+href="https://db.onlinewebfonts.com/c/1aa3377e489837a26d019bba501e779d?family=HelveticaNowDisplayW01-Rg">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- VIDEO -->
+
+<div class="video-wrapper">
+
+<video
+id="bgVideo"
+muted
+playsinline
+autoplay
+loop
+preload="auto">
+
+<source
+src="assets/robot.mp4"
+type="video/mp4">
+
+</video>
+
+</div>
+
+<!-- MOBILE OVERLAY -->
+
+<div id="mobileMenu" class="mobile-menu">
+
+<a href="#ai">AI</a>
+<a href="#robotics">Robotics</a>
+<a href="#space">Space</a>
+<a href="#quantum">Quantum</a>
+<a href="#brain">Neural Tech</a>
+
+</div>
+
+<!-- NAVBAR -->
+
+<header>
+
+<div class="logo">
+
+<span>FutureTech Museum®</span>
+
+<span class="star">✳︎</span>
+
+</div>
+
+<nav>
+
+<a href="#ai">AI</a>,
+<a href="#robotics">Robotics</a>,
+<a href="#space">Space</a>,
+<a href="#quantum">Quantum</a>,
+<a href="#brain">Neural Tech</a>
+
+</nav>
+
+<a href="#timeline" class="cta">
+Explore Timeline
+</a>
+
+<button id="menuBtn" class="menu-btn">
+
+<span></span>
+<span></span>
+<span></span>
+
+</button>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="blur-text">
+
+Welcome to FutureTech Museum<br>
+
+A curated collection of tomorrow's innovations
+
+</div>
+
+<h1 id="typewriter"></h1>
+
+<div class="pill-container">
+
+<button class="pill">
+Explore AI Gallery
+</button>
+
+<button class="pill">
+Visit Robotics Hall
+</button>
+
+<button class="pill">
+Enter Space Wing
+</button>
+
+<button class="pill">
+Quantum Lab
+</button>
+
+<button class="pill email-pill" id="copyEmail">
+
+future@museum.tech
+
+<svg
+width="12"
+height="12"
+viewBox="0 0 24 24"
+fill="none">
+
+<rect
+x="9"
+y="9"
+width="13"
+height="13"
+stroke="currentColor"/>
+
+<rect
+x="2"
+y="2"
+width="13"
+height="13"
+stroke="currentColor"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- HALLS -->
+
+<section class="museum-section" id="ai">
+
+<h2>🤖 Artificial Intelligence</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Machine Learning</h3>
+<p>Systems that learn patterns from data and improve automatically.</p>
+</div>
+
+<div class="card">
+<h3>Generative AI</h3>
+<p>Create text, code, images and ideas using advanced neural networks.</p>
+</div>
+
+<div class="card">
+<h3>Autonomous Systems</h3>
+<p>Machines capable of making decisions without human intervention.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="museum-section" id="robotics">
+
+<h2>🦾 Robotics</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Industrial Robots</h3>
+<p>Transforming manufacturing with speed and precision.</p>
+</div>
+
+<div class="card">
+<h3>Medical Robotics</h3>
+<p>Performing surgeries with microscopic accuracy.</p>
+</div>
+
+<div class="card">
+<h3>Humanoid Robots</h3>
+<p>The next generation of intelligent assistants.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="museum-section" id="space">
+
+<h2>🚀 Space Colonies</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Mars Settlements</h3>
+<p>Humanity's first permanent home beyond Earth.</p>
+</div>
+
+<div class="card">
+<h3>Orbital Cities</h3>
+<p>Massive habitats floating above our planet.</p>
+</div>
+
+<div class="card">
+<h3>Deep Space Missions</h3>
+<p>Exploration of distant worlds and galaxies.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="museum-section" id="quantum">
+
+<h2>⚛️ Quantum Computing</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Qubits</h3>
+<p>The building blocks of quantum computation.</p>
+</div>
+
+<div class="card">
+<h3>Quantum Supremacy</h3>
+<p>Solving problems impossible for classical machines.</p>
+</div>
+
+<div class="card">
+<h3>Future Impact</h3>
+<p>Transforming science, security and medicine.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="museum-section" id="brain">
+
+<h2>🧠 Brain Computer Interfaces</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Neural Links</h3>
+<p>Direct communication between brains and computers.</p>
+</div>
+
+<div class="card">
+<h3>Thought Control</h3>
+<p>Devices controlled entirely through intention.</p>
+</div>
+
+<div class="card">
+<h3>Human Enhancement</h3>
+<p>Expanding human capabilities beyond biology.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="timeline" id="timeline">
+
+<h2>Future Timeline</h2>
+
+<div class="timeline-card">
+
+<p>2025 → AI Expansion</p>
+<p>2035 → Advanced Robotics</p>
+<p>2050 → Mars Colonies</p>
+<p>2075 → Quantum Networks</p>
+<p>2100 → Human-AI Symbiosis</p>
+
+</div>
+
+</section>
+<section class="stats-section">
+
+<div>
+<h3>2035</h3>
+<p>AI Expansion</p>
+</div>
+
+<div>
+<h3>2050</h3>
+<p>Robotic Workforce</p>
+</div>
+
+<div>
+<h3>2075</h3>
+<p>Quantum Networks</p>
+</div>
+
+<div>
+<h3>2100</h3>
+<p>Human-AI Symbiosis</p>
+</div>
+
+</section>
+<div class="footer-mask"></div>
+<footer class="museum-footer">
+
+    <div class="footer-left">
+
+        <p class="footer-text">
+            Subscribe to receive updates on future technologies,
+            museum exhibits and innovation research.
+        </p>
+
+        <div class="footer-form">
+
+            <input type="text" placeholder="First Name">
+            <input type="text" placeholder="Last Name">
+            <input type="email" placeholder="Email">
+
+            <button>
+                Join
+            </button>
+
+        </div>
+
+        <h1 class="footer-brand">
+            FutureTech
+            <br>
+            Museum
+        </h1>
+
+    </div>
+
+    <div class="footer-right">
+
+        <a href="#ai">Artificial Intelligence</a>
+
+        <a href="#robotics">Robotics</a>
+
+        <a href="#space">Space Colonies</a>
+
+        <a href="#quantum">Quantum Computing</a>
+
+        <a href="#brain">Neural Interfaces</a>
+
+        <div class="footer-small">
+
+            <div>EN</div>
+
+            <div>2050+</div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
